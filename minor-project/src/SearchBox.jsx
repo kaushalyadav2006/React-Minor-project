@@ -14,9 +14,10 @@ export default function SearchBox() {
       `${API_URL}?q=${city}&appid=${API_KEY}&units=metrics`,
     );
     let jsonResponse = await response.json();
-    console.log(jsonResponse);
+    // console.log(jsonResponse);
 
     let result = {
+      city: city,
       temp: jsonResponse.main.temp,
       tempMin: jsonResponse.main.temp_min,
       tempMax: jsonResponse.main.temp_max,
@@ -24,7 +25,7 @@ export default function SearchBox() {
       feelsLike: jsonResponse.main.feels_like,
       weather: jsonResponse.weather[0].description,
     };
-    console.log(result);  
+    console.log(result);
   };
 
   let handleChange = (evt) => {
