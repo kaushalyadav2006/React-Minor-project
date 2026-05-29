@@ -13,7 +13,7 @@ export default function SearchBox({ updateInfo }) {
   let getWeatherInfo = async () => {
     try {
       let response = await fetch(
-        `${API_URL}?q=${city}&appid=${API_KEY}&units=metrics`,
+        `${API_URL}?q=${city}&appid=${API_KEY}&units=metric`,
       );
       let jsonResponse = await response.json();
       // console.log(jsonResponse);
@@ -65,7 +65,9 @@ export default function SearchBox({ updateInfo }) {
         <Button type="submit" variant="contained">
           Search
         </Button>
-        {error && <p style={{ color: "red" }}>City not found. Please try again.</p>}
+        {error && (
+          <p style={{ color: "red" }}>City not found. Please try again.</p>
+        )}
       </form>
     </div>
   );

@@ -5,12 +5,12 @@ import InfoBox from "./InfoBox";
 export default function WeatherApp() {
   const [weatherInfo, setWeatherInfo] = useState({
     city: "Delhi",
-    feelsLike: 283.42,
-    humidity: 87,
-    temp: 284.01,
-    tempMax: 285.1,
-    tempMin: 282.09,
-    weather: "broken clouds",
+    feelsLike: 28.24,
+    humidity: 47,
+    temp: 28.05,
+    tempMax: 28.05,
+    tempMin: 28.05,
+    weather: "haze",
   });
 
   let updateInfo = (newInfo) => {
